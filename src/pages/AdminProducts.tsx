@@ -304,7 +304,7 @@ const AdminProducts = () => {
                       {product.name}
                     </TableCell>
                     <TableCell>
-                      <Badge variant="secondary">{product.category?.name || 'N/A'}</Badge>
+                      <Badge variant="secondary">{product?.category_name || 'N/A'}</Badge>
                     </TableCell>
                     <TableCell>{formatPrice(product.price)}</TableCell>
                     <TableCell>
